@@ -56,4 +56,6 @@ export const footerNav = [
   { href: "/blog", label: "Shop talk" },
   { href: "/claim-a-spot/print", label: "Paper sign-up form" },
   { href: "/privacy", label: "Privacy" },
+  { href: "/terms", label: "Terms" },
+  { href: "/accessibility", label: "Accessibility" },
 ] as const;

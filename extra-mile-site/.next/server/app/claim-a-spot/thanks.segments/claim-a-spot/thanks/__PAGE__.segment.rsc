@@ -1,0 +1,22 @@
+1:"$Sreact.fragment"
+2:I[22016,["/_next/static/chunks/22i43cg4l4-dq.js"],""]
+3:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+8:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+9:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+a:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+c:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+d:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+7:X
+f:X
+f:C
+0:{"buildId":"7-hOhvKlYkAWo8OTZzez3","data":[{"rsc":["$","$1","c",{"children":[["$","section",null,{"className":"container-page py-20","children":[["$","h1",null,{"className":"text-h1","children":"Your spot is claimed"}],["$","p",null,{"className":"measure mt-5 text-xl text-ink-soft","children":["We have your answers and will reach out the way you asked. If you would rather not wait, call ",["$","a",null,{"href":"tel:+13862435888","className":"link","children":"(386) 243-5888"}],"."]}],["$","p",null,{"className":"mt-8","children":["$","$L2",null,{"href":"/how-it-works","className":"btn btn-secondary","children":"See how the first week works"}]}]]}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":"$@6","staleTime":"$7","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L8",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f2f5ee"}]]}],["$","div",null,{"hidden":true,"children":["$","$L9",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Your Spot Is Claimed | Extra Mile"}],["$","meta","1",{"name":"description","content":"Your founding-member sign-up was received."}],["$","meta","2",{"name":"application-name","content":"Extra Mile"}],["$","meta","3",{"name":"author","content":"Tyler Warner"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"creator","content":"Extra Mile"}],["$","meta","6",{"name":"publisher","content":"Extra Mile"}],["$","meta","7",{"name":"robots","content":"noindex, follow"}],["$","link","8",{"rel":"canonical","href":"https://goextramile.tech/claim-a-spot/thanks"}],["$","meta","9",{"name":"format-detection","content":"address=no"}],["$","meta","10",{"property":"og:title","content":"Your Spot Is Claimed"}],["$","meta","11",{"property":"og:description","content":"Your founding-member sign-up was received."}],["$","meta","12",{"property":"og:url","content":"https://goextramile.tech/claim-a-spot/thanks"}],["$","meta","13",{"property":"og:site_name","content":"Extra Mile"}],["$","meta","14",{"property":"og:locale","content":"en_US"}],["$","meta","15",{"property":"og:type","content":"website"}],["$","meta","16",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","17",{"name":"twitter:title","content":"Your Spot Is Claimed"}],["$","meta","18",{"name":"twitter:description","content":"Your founding-member sign-up was received."}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2_zrr0sclbtnh.svg","sizes":"any","type":"image/svg+xml"}],["$","$La","20",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"isPartial":"$@b","staleTime":"$7","varyParams":null},{"rsc":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}]}]]}],"isPartial":"$@e","staleTime":"$7","varyParams":"$f"},{"rsc":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}]}]]}],"isPartial":"$@10","staleTime":"$7","varyParams":"$f"}],"isUpgradeableISRFallback":false,"a":"$@11","rootVaryParams":null,"needsRuntimeRequest":"$@12"}
+5:null
+12:true
+7:300
+7:C
+11:0
+b:"$undefined"
+e:"$undefined"
+10:"$undefined"
+6:"$undefined"
