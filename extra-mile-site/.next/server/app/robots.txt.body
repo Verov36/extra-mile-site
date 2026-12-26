@@ -1,0 +1,6 @@
+User-Agent: *
+Allow: /
+Disallow: /api/
+Disallow: /claim-a-spot/thanks
+
+Sitemap: https://goextramile.tech/sitemap.xml

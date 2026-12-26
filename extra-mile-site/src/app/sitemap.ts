@@ -30,5 +30,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...posts.map((p) => page(`/blog/${p.slug}`, 0.5, new Date(`${p.date}T12:00:00Z`))),
     page("/claim-a-spot/print", 0.3),
     page("/privacy", 0.2),
+    page("/terms", 0.2),
+    page("/accessibility", 0.2),
   ];
 }

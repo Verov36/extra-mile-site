@@ -141,8 +141,10 @@ export function LeadForm({ serverError }: { serverError?: string }) {
           {message}
         </p>
         <p className="text-[0.95rem] text-ink-soft">
-          No card and no payment info. We use your answers to contact you about Extra Mile, and we
-          do not share or sell them.
+          No card and no payment info. By claiming a spot you agree that we may contact you
+          about Extra Mile by phone, text or email. We do not share or sell your answers. See
+          our <a href="/privacy" className="underline">privacy page</a> and{" "}
+          <a href="/terms" className="underline">terms</a>.
         </p>
       </div>
     </form>

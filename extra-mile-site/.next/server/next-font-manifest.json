@@ -1,0 +1,27 @@
+{
+  "app": {
+    "[project]/src/app/_not-found/page": [],
+    "[project]/src/app/about/page": [],
+    "[project]/src/app/accessibility/page": [],
+    "[project]/src/app/areas/[slug]/page": [],
+    "[project]/src/app/areas/page": [],
+    "[project]/src/app/blog/[slug]/page": [],
+    "[project]/src/app/blog/page": [],
+    "[project]/src/app/claim-a-spot/page": [],
+    "[project]/src/app/claim-a-spot/print/page": [],
+    "[project]/src/app/claim-a-spot/thanks/page": [],
+    "[project]/src/app/faq/page": [],
+    "[project]/src/app/founding-members/page": [],
+    "[project]/src/app/how-it-works/page": [],
+    "[project]/src/app/industries/[slug]/page": [],
+    "[project]/src/app/industries/page": [],
+    "[project]/src/app/page": [],
+    "[project]/src/app/privacy/page": [],
+    "[project]/src/app/services/[slug]/page": [],
+    "[project]/src/app/services/page": [],
+    "[project]/src/app/terms/page": []
+  },
+  "appUsingSizeAdjust": true,
+  "pages": {},
+  "pagesUsingSizeAdjust": false
+}

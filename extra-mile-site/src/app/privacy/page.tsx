@@ -40,6 +40,22 @@ export default function PrivacyPage() {
             </p>
           </div>
           <div>
+            <h2 className="text-[1.4rem] text-ink">Cookies and tracking</h2>
+            <p className="mt-2">
+              This website does not use advertising cookies or analytics trackers. The company that
+              hosts the site keeps standard technical logs, such as IP addresses, to keep it
+              running and secure. Your sign-up is delivered to us by email through an email
+              delivery service.
+            </p>
+          </div>
+          <div>
+            <h2 className="text-[1.4rem] text-ink">Children</h2>
+            <p className="mt-2">
+              Extra Mile is for business owners. It is not directed to children, and we do not
+              knowingly collect their information.
+            </p>
+          </div>
+          <div>
             <h2 className="text-[1.4rem] text-ink">Questions, corrections, deletion</h2>
             <p className="mt-2">
               Call <a href={site.phone.href}>{site.phone.display}</a> or email{" "}
